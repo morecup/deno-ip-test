@@ -1,0 +1,11 @@
+{
+  "name": "deno-deploy-ip-test",
+  "version": "1.0.0",
+  "description": "Deno Deploy 出站 IP 行为验证工具",
+  "exports": "./main.ts",
+  "tasks": {
+    "dev": "deno run --allow-net --allow-env main.ts",
+    "test": "deno test --allow-net --allow-env"
+  },
+  "imports": {}
+}
